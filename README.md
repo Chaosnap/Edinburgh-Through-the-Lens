@@ -4,7 +4,7 @@
 
 这段路在 Blender 里连成了一片。用 Python 从街道和高程数据起步，逐段搭出桥梁、站房、砂岩立面、石阶与屋顶。十四张照片和十四段运镜共用这座街区。打开工程，可以走下桥，也可以转过身，沿着刚才的路望回去。
 
-**[下载 44 秒短片 · 1080p / 24 fps](https://github.com/w1379/Edinburgh-Through-the-Lens/releases/download/v1.0.0/The.Flowers.of.Edinburgh.mp4)**　·　[影片与配乐](docs/film.md)　·　[重建工程](#build)　·　[制作记录](docs/process.md)
+**[下载 44 秒短片 · 1080p / 24 fps](https://github.com/w1379/Edinburgh-Through-the-Lens/releases/download/v1.0.0/The.Flowers.of.Edinburgh.mp4)**　·　[创作提示词](docs/prompt.md)　·　[影片与配乐](docs/film.md)　·　[重建工程](#build)　·　[制作记录](docs/process.md)
 
 <p align="center">
   <a href="docs/gallery/01-waverley-bridge.webp"><img src="docs/gallery/01-waverley-bridge.webp" width="640" alt="01 从雨后的 Waverley Bridge 南望，红色出租车、两座角塔与圣吉尔斯王冠依次展开"></a>
