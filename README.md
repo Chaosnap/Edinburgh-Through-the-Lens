@@ -4,9 +4,9 @@
 
 在线观看 44 秒短片《爱丁堡之花》，翻看七幅街景，或在韦弗利桥和科克本街转动视角，环顾雨后的老城。
 
-从 Waverley Bridge 望过去，圣吉尔斯大教堂的王冠像是落在了街角旅馆的屋顶上。走过桥，绕过圆塔，再沿石阶上行二十多米，才能看清两座建筑之间隔了多少条街。
+雨停了，韦弗利桥上还有人撑着伞。隔着车流望去，老城的窗台、屋脊和烟囱层层叠在一起。走到桥头，才看见一条路绕过街角的圆塔，沿着山坡蜿蜒而上。
 
-这段路在 Blender 里连成了一片。用 Python 从街道和高程数据起步，逐段搭出桥梁、站房、砂岩立面、石阶与屋顶。十四张照片和十四段运镜共用这座街区。打开工程，可以走下桥，也可以转过身，沿着刚才的路望回去。
+我在 Blender 里重建了从韦弗利桥到皇家一英里的这段路。先用 Python 读取街道和高程数据，再逐段搭出桥梁、站房、砂岩立面、石阶与屋顶。十四张照片和十四段运镜共用这座街区。打开工程，可以走下桥，也可以转过身，沿着刚才的路望回去。
 
 **[下载 44 秒短片 · 1080p / 24 fps](https://github.com/w1379/Edinburgh-Through-the-Lens/releases/download/v1.0.0/The.Flowers.of.Edinburgh.mp4)**　·　[创作提示词](docs/prompt.md)　·　[影片与配乐](docs/film.md)　·　[重建工程](#build)　·　[制作记录](docs/process.md)
 
@@ -16,16 +16,16 @@
   <strong>01　雨停在桥上</strong>　·　Waverley Bridge　·　107.6 mm
 </p>
 
-## 沿街上行
+## 从桥头出发
 
 <p align="center">
-  <a href="docs/gallery/04-cockburn-hotel.webp"><img src="docs/gallery/04-cockburn-hotel.webp" width="40%" alt="04 旧 Cockburn Hotel 圆角入口上方层层挑出的石托"></a>
-  <a href="docs/gallery/11-st-giles.webp"><img src="docs/gallery/11-st-giles.webp" width="58%" alt="11 圣吉尔斯大教堂的石窗与沿高街展开的湿石板路"></a>
+  <a href="docs/gallery/04-cockburn-hotel.webp"><img src="docs/gallery/04-cockburn-hotel.webp" width="37%" alt="04 旧 Cockburn Hotel 圆角入口上方层层挑出的石托"></a>
+  <a href="docs/gallery/14-princes-street.webp"><img src="docs/gallery/14-princes-street.webp" width="61%" alt="14 从 Market Street 回望桥面、王子街和司各特纪念碑"></a>
 </p>
 
-**04　旧 Cockburn Hotel**　·　22.4 mm　　 **11　圣吉尔斯大教堂**　·　27.5 mm
+**04　旧 Cockburn Hotel**　·　22.4 mm　　 **14　桥的另一头**　·　40.2 mm
 
-桥上长焦画面里的两座建筑。站到门前，能看到圆塔怎样托住方形山墙，也能看清教堂高窗里的石质花格。
+站在旧旅馆门前，抬头能看见圆塔上挑出的层层石托。转过身，桥面一直伸向王子街，左手边是花园里的司各特纪念碑。
 
 <p align="center">
   <a href="docs/gallery/06-malt-shovel.webp"><img src="docs/gallery/06-malt-shovel.webp" width="58%" alt="06 Cockburn Street 上坡，The Malt Shovel 的金字招牌映在湿地上"></a>
@@ -36,16 +36,16 @@
 
 Cockburn Street 还留着天光。转进窄巷，门上的两盏壁灯已经照亮了石板。
 
-## 向北回望
+## 高街与窄巷
 
 <p align="center">
-  <a href="docs/gallery/14-princes-street.webp"><img src="docs/gallery/14-princes-street.webp" width="65%" alt="14 从 Market Street 回望桥面、王子街和司各特纪念碑"></a>
-  <a href="docs/gallery/13-scott-monument.webp"><img src="docs/gallery/13-scott-monument.webp" width="33%" alt="13 一盏巷灯旁，司各特纪念碑从旧城石墙之间露出尖顶"></a>
+  <a href="docs/gallery/11-st-giles.webp"><img src="docs/gallery/11-st-giles.webp" width="62%" alt="11 圣吉尔斯大教堂的石窗与沿高街展开的湿石板路"></a>
+  <a href="docs/gallery/13-scott-monument.webp"><img src="docs/gallery/13-scott-monument.webp" width="36%" alt="13 一盏巷灯旁，司各特纪念碑从旧城石墙之间露出尖顶"></a>
 </p>
 
-**14　桥的另一头**　·　40.2 mm　　 **13　回望新城**　·　55.7 mm
+**11　圣吉尔斯大教堂**　·　27.5 mm　　 **13　回望新城**　·　55.7 mm
 
-两张照片里是同一座司各特纪念碑。短片收尾时，先在巷口对焦塔尖，再切回桥上。远处的塔留在画面里，近处的巷灯换成了桥灯。
+走上高街，抬头就能看清圣吉尔斯大教堂高窗上的石雕花格。转进窄巷，沿石阶往下望，桥边那座纪念碑的尖顶又出现在两面石墙之间。
 
 [七个精选机位](manifests/selection.json) 保留摄影集原编号。点击图片可查看长边 1920 像素的 WebP。照片和影片使用 Blender Cycles 渲染，经 NVIDIA DLSS 5 处理。参考摄影只用于取景和色调比对。
 
@@ -66,7 +66,7 @@ python tools/build.py prints
 python tools/build.py preview --view 01
 ```
 
-打开 **`Waverley Bridge - Prints.blend`**，右上角可以切换 14 个场景。精选机位带 ★，相机自定义属性 `Selection` 记录上述排列顺序。数字键盘 0 可进出相机，F12 可渲染当前机位。最后一条命令生成低采样校样 `iterations/proof-01.png`。
+打开 **`Waverley Bridge - Prints.blend`**，右上角可以切换 14 个场景。精选机位带 ★，相机自定义属性 `Selection` 记录[摄影集原顺序](manifests/selection.json)，与本页的展示顺序略有不同。数字键盘 0 可进出相机，F12 可渲染当前机位。最后一条命令生成低采样校样 `iterations/proof-01.png`。
 
 ```powershell
 python tools/build.py reel
