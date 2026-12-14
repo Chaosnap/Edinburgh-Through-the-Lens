@@ -86,3 +86,11 @@ python tools/build.py reel
 | 运行、改模和核验 | [构建说明](AGENTS.md) · [复现记录](docs/verification.md) · [数据及素材署名](THIRD_PARTY.md) |
 
 街区围绕摄影与运镜路线建模，远景主要保留天际线与遮挡关系，部分商铺只做了橱窗后的进深。数据来自 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) 和 Scottish Public Sector LiDAR。材质与天空来自 [Poly Haven](https://polyhaven.com/)。
+
+## 许可与署名
+
+本项目的原创代码和配套文档文字采用 [MIT 许可证](LICENSE)。你可以修改、分发或商用这些代码和文字。复制全部或实质性部分时，请保留版权声明和许可声明。
+
+你可以按上面的步骤在本地重建场景、渲染和试听。本项目保留对原创三维模型与场景设计、渲染图、短片、编曲及最终混音的权利。MIT 许可不涵盖这些作品。如需单独转载、改编或商用，请先取得相应授权，法律或其他许可已允许的情形除外。
+
+地图、高程、字体、材质和声音素材各有许可。详见[授权范围与第三方署名](THIRD_PARTY.md)。

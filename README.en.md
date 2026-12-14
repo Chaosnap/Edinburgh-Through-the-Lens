@@ -107,3 +107,11 @@ The accompanying guides and production notes are in Chinese.
 I modelled the streets in detail along the camera routes. Further away, I simplified the buildings to preserve the skyline and the way one rooftop hides the next. Some shop interiors extend only a short way beyond the window.
 
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Elevation data from Scottish Public Sector LiDAR. Textures and skies from [Poly Haven](https://polyhaven.com/).
+
+## Licensing and credits
+
+The [MIT License](LICENSE) covers the project’s original code and accompanying documentation text. You may modify, distribute and use them commercially. Keep the copyright and permission notices in all copies or substantial portions.
+
+You can follow the steps above to rebuild the scenes, render images and listen to the mix locally. The creators reserve their rights in the original 3D models and scene designs, renders, film, musical arrangement and final mix. The MIT License does not cover these works. Please obtain permission before republishing, adapting or using them commercially unless the law or another licence already permits your use.
+
+Maps, elevation data, fonts, textures and sound samples carry their own terms. See [licensing scope and third-party credits](THIRD_PARTY.md).
