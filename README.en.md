@@ -112,6 +112,15 @@ Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright
 
 The [MIT License](LICENSE) covers the project’s original code and accompanying documentation text. You may modify, distribute and use them commercially. Keep the copyright and permission notices in all copies or substantial portions.
 
-You can follow the steps above to rebuild the scenes, render images and listen to the mix locally. The creators reserve their rights in the original 3D models and scene designs, renders, film, musical arrangement and final mix. The MIT License does not cover these works. Please obtain permission before republishing, adapting or using them commercially unless the law or another licence already permits your use.
+The original 3D models, scene designs, renders, film, musical arrangement and final mix are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). **You may share and adapt them for non-commercial purposes without asking first.** When sharing, credit the creator, link to the source and licence, and indicate any changes. Commercial use requires separate permission.
 
-Maps, elevation data, fonts, textures and sound samples carry their own terms. See [licensing scope and third-party credits](THIRD_PARTY.md).
+Example credit (adjust the description of changes as needed)
+
+```text
+Edinburgh Through the Lens — w1379
+https://github.com/w1379/Edinburgh-Through-the-Lens
+CC BY-NC 4.0 — https://creativecommons.org/licenses/by-nc/4.0/
+Changes: cropped
+```
+
+Maps, elevation data, fonts, textures and sound samples carry their own terms. Keep any required credits for the materials you use. See [licensing scope and third-party credits](THIRD_PARTY.md).

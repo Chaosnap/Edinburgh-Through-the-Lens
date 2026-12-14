@@ -91,6 +91,15 @@ python tools/build.py reel
 
 本项目的原创代码和配套文档文字采用 [MIT 许可证](LICENSE)。你可以修改、分发或商用这些代码和文字。复制全部或实质性部分时，请保留版权声明和许可声明。
 
-你可以按上面的步骤在本地重建场景、渲染和试听。本项目保留对原创三维模型与场景设计、渲染图、短片、编曲及最终混音的权利。MIT 许可不涵盖这些作品。如需单独转载、改编或商用，请先取得相应授权，法律或其他许可已允许的情形除外。
+原创三维模型与场景设计、渲染图、短片、编曲及最终混音采用 [CC BY-NC 4.0（署名—非商业性使用）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)。**非商业转载和改编无需另行询问。** 分享时请注明作者和来源、附上许可链接，并标明所做的修改。商业使用须另行取得授权。
 
-地图、高程、字体、材质和声音素材各有许可。详见[授权范围与第三方署名](THIRD_PARTY.md)。
+署名示例（请按实际使用情况修改）
+
+```text
+Edinburgh Through the Lens — w1379
+https://github.com/w1379/Edinburgh-Through-the-Lens
+CC BY-NC 4.0 — https://creativecommons.org/licenses/by-nc/4.0/
+修改：已裁剪
+```
+
+地图、高程、字体、材质和声音素材各有许可。请同时保留所用素材要求的署名，详见[授权范围与第三方署名](THIRD_PARTY.md)。

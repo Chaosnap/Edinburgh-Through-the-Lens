@@ -1,15 +1,15 @@
 # 授权范围与第三方署名 · Licensing and credits
 
-[MIT](LICENSE) 适用于本项目原创代码和配套文档的文字。以下按使用对象区分授权范围。
-
-| 使用对象 | 适用范围 |
+| 使用对象 | 适用许可 |
 | --- | --- |
-| 原创代码与文档文字 | 可按 MIT 使用、修改、分发和商用。复制全部或实质性部分时须保留版权与许可声明。 |
-| 原创场景与影像 | 可按 [README](README.md#build) 在本地重建和渲染。项目保留原创模型、场景设计、[七幅街景](docs/gallery/)和[短片](https://github.com/w1379/Edinburgh-Through-the-Lens/releases/tag/v1.0.0)的相关权利。图片嵌入文档后仍按图像作品处理。 |
-| 编曲与录音 | [编曲脚本](sound/flowers.py)中的程序代码适用 MIT。项目保留对本片原创编曲及[最终混音](sound/Edinburgh%20-%20Film%20Mix.wav)的相关权利，不对传统曲调和第三方采样主张独占权利。 |
-| 第三方数据与素材 | 分别遵循下列原许可。项目的权利保留不限制原许可已授予的权利。 |
+| 原创代码与配套文档文字 | [MIT](LICENSE)。允许商用、修改和分发。复制全部或实质性部分时须保留版权与许可声明。 |
+| 原创模型、场景设计、渲染图与影片 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)。包括使用脚本重建的本项目原创模型、文档中的[七幅街景](docs/gallery/)以及[短片《爱丁堡之花》](https://github.com/w1379/Edinburgh-Through-the-Lens/releases/tag/v1.0.0)。 |
+| 编曲与录音 | [编曲脚本](sound/flowers.py)的程序代码适用 MIT。本片原创编曲与[最终混音](sound/Edinburgh%20-%20Film%20Mix.wav)适用 CC BY-NC 4.0。项目不对传统曲调或第三方采样主张独占权利。 |
+| 第三方数据与素材 | 适用下列各自的许可。项目许可不改变原有授权。 |
 
-**English.** The [MIT License](LICENSE) covers the original code (including the scene and music scripts) and accompanying documentation text. You may rebuild and render locally. The creators reserve their rights in the original models, scene designs, images, film, arrangement and final mix, including images embedded in documentation. These rights do not extend to the traditional tune or third-party materials. See the [English README](README.en.md#licensing-and-credits) for reuse guidance.
+**非商业使用无需另行询问。** 你可以转载、改编和分享上述 CC BY-NC 4.0 作品。分享时请[署名并链接来源与许可](README.md#许可与署名)，标明改动，保留已有的修改说明和适用的第三方署名。以获取商业优势或金钱回报为主要目的的使用需另行授权。法律允许的例外与限制不受影响。详见[许可全文](LICENSES/CC-BY-NC-4.0.txt)。
+
+**English.** The [MIT License](LICENSE) covers original code and accompanying documentation text, including the code used to build scenes and perform the score. [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) covers the project’s original models and scene designs (including those rebuilt from the scripts), renders, film, musical arrangement and final mix. You can share and adapt these works for non-commercial purposes without contacting the creators. Follow the [credit example](README.en.md#licensing-and-credits), indicate changes and retain previous modification notices and applicable third-party credits. Commercial use of these works requires separate permission. Third-party licences and legal exceptions remain unaffected.
 
 ## 街道与地形
 
