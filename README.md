@@ -91,14 +91,14 @@ python tools/build.py reel
 
 本项目的原创代码和配套文档文字采用 [MIT 许可证](LICENSE)。你可以修改、分发或商用这些代码和文字。复制全部或实质性部分时，请保留版权声明和许可声明。
 
-原创三维模型与场景设计、渲染图、短片、编曲及最终混音采用 [CC BY-NC 4.0（署名—非商业性使用）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)。**非商业转载和改编无需另行询问。** 分享时请注明作者和来源、附上许可链接，并标明所做的修改。商业使用须另行取得授权。
+原创三维模型与场景设计、渲染图、短片、编曲及最终混音采用 [CC BY 4.0（署名）](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。**允许转载、改编和商用，无需另行询问。** 分享时请注明作者和来源、附上许可链接，并标明所做的修改。
 
 署名示例（请按实际使用情况修改）
 
 ```text
 Edinburgh Through the Lens — w1379
 https://github.com/w1379/Edinburgh-Through-the-Lens
-CC BY-NC 4.0 — https://creativecommons.org/licenses/by-nc/4.0/
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 修改：已裁剪
 ```
 

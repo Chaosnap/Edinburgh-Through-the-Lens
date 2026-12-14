@@ -3,13 +3,13 @@
 | 使用对象 | 适用许可 |
 | --- | --- |
 | 原创代码与配套文档文字 | [MIT](LICENSE)。允许商用、修改和分发。复制全部或实质性部分时须保留版权与许可声明。 |
-| 原创模型、场景设计、渲染图与影片 | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)。包括使用脚本重建的本项目原创模型、文档中的[七幅街景](docs/gallery/)以及[短片《爱丁堡之花》](https://github.com/w1379/Edinburgh-Through-the-Lens/releases/tag/v1.0.0)。 |
-| 编曲与录音 | [编曲脚本](sound/flowers.py)的程序代码适用 MIT。本片原创编曲与[最终混音](sound/Edinburgh%20-%20Film%20Mix.wav)适用 CC BY-NC 4.0。项目不对传统曲调或第三方采样主张独占权利。 |
+| 原创模型、场景设计、渲染图与影片 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。包括使用脚本重建的本项目原创模型、文档中的[七幅街景](docs/gallery/)以及[短片《爱丁堡之花》](https://github.com/w1379/Edinburgh-Through-the-Lens/releases/tag/v1.0.0)。 |
+| 编曲与录音 | [编曲脚本](sound/flowers.py)的程序代码适用 MIT。本片原创编曲与[最终混音](sound/Edinburgh%20-%20Film%20Mix.wav)适用 CC BY 4.0。项目不对传统曲调或第三方采样主张独占权利。 |
 | 第三方数据与素材 | 适用下列各自的许可。项目许可不改变原有授权。 |
 
-**非商业使用无需另行询问。** 你可以转载、改编和分享上述 CC BY-NC 4.0 作品。分享时请[署名并链接来源与许可](README.md#许可与署名)，标明改动，保留已有的修改说明和适用的第三方署名。以获取商业优势或金钱回报为主要目的的使用需另行授权。法律允许的例外与限制不受影响。详见[许可全文](LICENSES/CC-BY-NC-4.0.txt)。
+**上述 CC BY 4.0 作品允许转载、改编和商用，无需另行询问。** 分享时请[署名并链接来源与许可](README.md#许可与署名)，标明改动，保留已有的修改说明和适用的第三方署名。署名不得暗示原作者为你的使用背书。法律允许的例外与限制不受影响。详见[许可全文](LICENSES/CC-BY-4.0.txt)。
 
-**English.** The [MIT License](LICENSE) covers original code and accompanying documentation text, including the code used to build scenes and perform the score. [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) covers the project’s original models and scene designs (including those rebuilt from the scripts), renders, film, musical arrangement and final mix. You can share and adapt these works for non-commercial purposes without contacting the creators. Follow the [credit example](README.en.md#licensing-and-credits), indicate changes and retain previous modification notices and applicable third-party credits. Commercial use of these works requires separate permission. Third-party licences and legal exceptions remain unaffected.
+**English.** The [MIT License](LICENSE) covers original code and accompanying documentation text, including the code used to build scenes and perform the score. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the project’s original models and scene designs (including those rebuilt from the scripts), renders, film, musical arrangement and final mix. You can share and adapt these works for any purpose, including commercial use, without contacting the creators. Follow the [credit example](README.en.md#licensing-and-credits), indicate changes and retain previous modification notices and applicable third-party credits. Attribution must not imply endorsement. Third-party licences and legal exceptions remain unaffected.
 
 ## 街道与地形
 

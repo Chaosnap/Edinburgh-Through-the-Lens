@@ -112,14 +112,14 @@ Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright
 
 The [MIT License](LICENSE) covers the project’s original code and accompanying documentation text. You may modify, distribute and use them commercially. Keep the copyright and permission notices in all copies or substantial portions.
 
-The original 3D models, scene designs, renders, film, musical arrangement and final mix are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). **You may share and adapt them for non-commercial purposes without asking first.** When sharing, credit the creator, link to the source and licence, and indicate any changes. Commercial use requires separate permission.
+The original 3D models, scene designs, renders, film, musical arrangement and final mix are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). **You may share and adapt them for any purpose, including commercial use, without asking first.** When sharing, credit the creator, link to the source and licence, and indicate any changes.
 
 Example credit (adjust the description of changes as needed)
 
 ```text
 Edinburgh Through the Lens — w1379
 https://github.com/w1379/Edinburgh-Through-the-Lens
-CC BY-NC 4.0 — https://creativecommons.org/licenses/by-nc/4.0/
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 Changes: cropped
 ```
 
