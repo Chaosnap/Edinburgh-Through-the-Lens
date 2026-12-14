@@ -2,6 +2,8 @@
 
 *Edinburgh Old Town — A Blender Reconstruction*
 
+**简体中文** · [English](README.en.md)
+
 **[走进爱丁堡老城 · Explore Edinburgh’s Old Town](https://w1379.com/works/edinburgh/)**
 
 在线观看 44 秒短片《爱丁堡之花》，翻看七幅街景，或在韦弗利桥和科克本街转动视角，环顾雨后的老城。
